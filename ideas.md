@@ -1,0 +1,1 @@
+- Build an app which is a collection of blogs from all the people I follow in tech - S Anand, Soumith Chintala, Simon Willson etc
