@@ -1,1 +1,2 @@
 - Build an app which is a collection of blogs from all the people I follow in tech - S Anand, Soumith Chintala, Simon Willson etc
+- An AI powered Video analysis app which can process large videos (will req cloud support)
